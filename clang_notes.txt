@@ -2,16 +2,16 @@
 26 December 2026
 
 [clang-ver]
-Cirrus clang version 24.0.0 (https://github.com/llvm/llvm-project 8b3ba5c2f7d224ad3a7bf451605e4faf2be9cbfa)
+Cirrus clang version 24.0.0-rt (https://github.com/llvm/llvm-project 751af27684094d3c5a88b8b335296d515c2d9297)
 
 [lld-ver]
-LLD 24.0.0 (https://github.com/llvm/llvm-project 8b3ba5c2f7d224ad3a7bf451605e4faf2be9cbfa) (compatible with GNU linkers)
+LLD 24.0.0 (https://github.com/llvm/llvm-project 751af27684094d3c5a88b8b335296d515c2d9297) (compatible with GNU linkers)
 
 [llvm-commit]
-https://github.com/llvm/llvm-project/commit/8b3ba5c2f7d224ad3a7bf451605e4faf2be9cbfa
+https://github.com/llvm/llvm-project/commit/751af27684094d3c5a88b8b335296d515c2d9297
 
 [llvm-commit-msg]
-[PowerPC] Word-align a soft-float long double on the stack on 32-bit SVR4 (#246991)
+[KnownFPClass][NFC] Use KnownFPClass instead of FPClassTest from getKnownFPClasses() (#253027)
 
 [host-glibc]
 2.43
@@ -23,4 +23,4 @@ https://github.com/llvm/llvm-project/commit/8b3ba5c2f7d224ad3a7bf451605e4faf2be9
 https://github.com/greenforce-project/greenforce_clang/releases/download/20261226/gf-clang-24.0.0-20261226.tar.gz
 
 [shasum]
-f3ae45c376f5c4434f5566c86564198846320052c3cd4ef57e9ae52beb7a95cc
+13d45b12e980dbcffa8b3ee46fb3e55b062ec6ca295b3cea2f046e8713c0fc1c
