@@ -1,26 +1,26 @@
 [date]
-7 November 2026
+26 December 2026
 
 [clang-ver]
-Cirrus clang version 24.0.0 (https://github.com/llvm/llvm-project bb87bbedb513c7cc9f3a8c058adc00154181cca1)
+Cirrus clang version 24.0.0 (https://github.com/llvm/llvm-project 8b3ba5c2f7d224ad3a7bf451605e4faf2be9cbfa)
 
 [lld-ver]
-LLD 24.0.0 (https://github.com/llvm/llvm-project bb87bbedb513c7cc9f3a8c058adc00154181cca1) (compatible with GNU linkers)
+LLD 24.0.0 (https://github.com/llvm/llvm-project 8b3ba5c2f7d224ad3a7bf451605e4faf2be9cbfa) (compatible with GNU linkers)
 
 [llvm-commit]
-https://github.com/llvm/llvm-project/commit/bb87bbedb513c7cc9f3a8c058adc00154181cca1
+https://github.com/llvm/llvm-project/commit/8b3ba5c2f7d224ad3a7bf451605e4faf2be9cbfa
 
 [llvm-commit-msg]
-[IndVars] Synthesize profile information for urem->select folding (#231990)
+[PowerPC] Word-align a soft-float long double on the stack on 32-bit SVR4 (#246991)
 
 [host-glibc]
-2.35
+2.43
 
 [size]
-43Mb
+75Mb
 
 [link-rel]
-https://github.com/greenforce-project/greenforce_clang/releases/download/20261107/gf-clang-24.0.0-20261107.tar.gz
+https://github.com/greenforce-project/greenforce_clang/releases/download/20261226/gf-clang-24.0.0-20261226.tar.gz
 
 [shasum]
-c0786cefe7db077db22dd4999842c1a57d15da45d7c78dd6d53189078a52b67f
+f3ae45c376f5c4434f5566c86564198846320052c3cd4ef57e9ae52beb7a95cc
