@@ -1,5 +1,5 @@
 [date]
-26 December 2026
+31 December 2026
 
 [clang-ver]
 Cirrus clang version 24.0.0-rt (https://github.com/llvm/llvm-project 751af27684094d3c5a88b8b335296d515c2d9297)
@@ -20,7 +20,7 @@ https://github.com/llvm/llvm-project/commit/751af27684094d3c5a88b8b335296d515c2d
 75Mb
 
 [link-rel]
-https://github.com/greenforce-project/greenforce_clang/releases/download/20261226/gf-clang-24.0.0-20261226.tar.gz
+https://github.com/greenforce-project/greenforce_clang/releases/download/20261231/gf-clang-24.0.0-20261231.tar.gz
 
 [shasum]
-13d45b12e980dbcffa8b3ee46fb3e55b062ec6ca295b3cea2f046e8713c0fc1c
+778e941676044517bd9fdecb3c6fdb60be78625392890b5a46962e2d16019c5c
